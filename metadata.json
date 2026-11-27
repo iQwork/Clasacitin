@@ -1,0 +1,6 @@
+{
+  "name": "منصة الدكتور ياسر ضياء الأسدي | Classification of Periodontal Disease",
+  "description": "منصة الدكتور ياسر ضياء الأسدي التفاعلية لطب وجراحة الفم والأسنان - تصنيف أمراض اللثة والأنسجة الداعمة (Classification of Periodontal Diseases 2017)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
